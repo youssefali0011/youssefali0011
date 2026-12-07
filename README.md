@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi there, I'm Youssef Ali 👋
 
-<!--
-**youssefali0011/youssefali0011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & AI Student** focused on **AI Engineering** — building practical LLM applications, RAG pipelines, and reliable backend systems in Python.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Project
+
+- **[ai-digest-cli](https://github.com/youssefali0011/ai-digest-cli)** — A Python command-line tool that fetches, deduplicates, and filters daily AI news and research papers from Hacker News and arXiv.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** Python, C++, SQL
+- **LLMs & RAG:** RAG Pipelines, Embeddings, Vector Search (`pgvector`), AI Agents, Prompt Engineering, Evals
+- **Backend & Databases:** FastAPI, PostgreSQL, Pydantic, REST APIs
+- **Engineering & DevOps:** Git, GitHub Actions (CI), Docker, Langfuse, `uv`, `pytest`, `ruff`
+
+---
+
+### 📫 Connect with Me
+
+- **LinkedIn:** https://www.linkedin.com/in/youssef-ali-ai/
+- **Email:** youssefa1212k@gmail.com
